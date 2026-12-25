@@ -1,0 +1,12 @@
+{
+  "name": "formclick",
+  "displayName": "Formclick",
+  "version": "1.0.0",
+  "description": "Add working forms to websites, create and publish shareable forms, send submissions to webhooks, and review responses with Formclick.",
+  "author": { "name": "Formtoolify Infotech Solutions Pvt Ltd" },
+  "homepage": "https://www.formclick.io/agents/form-backend/cursor",
+  "repository": "https://github.com/formclick/formclick-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["forms", "html-forms", "form-backend", "contact-form", "surveys", "submissions"],
+  "logo": "assets/icon.png"
+}
